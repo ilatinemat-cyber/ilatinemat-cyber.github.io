@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b10">
+  <title>ARSENAL SAMP | دنیای نقش‌آفرینی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="خانه">
+    <span class="brand-mark">A</span>
+    <span><b>ARSENAL <i>SAMP</i></b><small>ROLEPLAY COMMUNITY</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+  <nav class="nav" id="mainNav">
+    <a href="#home">خانه</a><a href="#features">امکانات</a><a href="#shop">فروشگاه</a>
+    <a href="#ranking">رتبه‌بندی</a><a href="#news">اخبار</a><a href="#rules">قوانین</a><a href="#support">پشتیبانی</a>
+  </nav>
+  <a class="nav-cta" href="#account">ورود / ثبت‌نام</a>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> دنیای جدید نقش‌آفرینی سن‌آندرس</div>
+    <h1>قلمرو خودت را<br><em>بساز و فرمانروایی کن</em></h1>
+    <p>به ARSENAL SAMP خوش آمدی؛ جایی برای رقابت، رفاقت و ساختن داستانی که فقط متعلق به توست.</p>
+    <div class="hero-actions"><a class="btn primary" href="#account">ورود به حساب کاربری <b>←</b></a><a class="btn ghost" href="#features">مشاهده امکانات</a></div>
+    <div class="hero-meta"><span>✦ جامعه بازیکنان</span><span>✦ سیستم نقش‌آفرینی</span><span>✦ رویدادهای ویژه</span></div>
+  </div>
+  <div class="hero-panel">
+    <div class="panel-top"><span class="live-dot"></span> وضعیت سرور <b>SERVER STATUS</b></div>
+    <div class="server-emblem">A</div>
+    <h2>ARSENAL SAMP</h2><p class="muted">اطلاعات اتصال سرور</p>
+    <div class="server-info"><div><small>آدرس سرور</small><strong id="serverAddress">تنظیم نشده</strong></div><button class="copy-btn" onclick="copyServer()">کپی</button></div>
+    <div class="server-stats"><div><small>وضعیت</small><b class="status-wait">به‌زودی</b></div><div><small>بازیکنان</small><b>— / —</b></div><div><small>پینگ</small><b>—</b></div></div>
+    <div class="panel-note">آی‌پی و وضعیت واقعی سرور پس از اتصال اطلاعات سرور نمایش داده می‌شود.</div>
+  </div>
+</section>
+
+<section class="ticker"><span>ARSENAL SAMP</span><b>✦</b><span>YOUR STORY STARTS HERE</span><b>✦</b><span>ROLEPLAY • COMMUNITY • ACTION</span></section>
+
+<section class="section" id="features">
+  <div class="section-head"><div><span class="eyebrow">WHY ARSENAL</span><h2>تجربه‌ای فراتر از بازی</h2></div><p>همه‌چیز برای ساختن یک تجربه جذاب و منظم کنار هم قرار گرفته است.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><span class="feature-icon">♛</span><h3>نقش‌آفرینی</h3><p>شخصیت خودت را بساز و مسیر مخصوص خودت را در شهر انتخاب کن.</p></article>
+    <article class="feature-card"><span class="feature-icon">⚔</span><h3>رقابت و رویداد</h3><p>در رویدادها شرکت کن، مهارتت را نشان بده و جایگاهت را بالا ببر.</p></article>
+    <article class="feature-card"><span class="feature-icon">◈</span><h3>جامعه فعال</h3><p>با بازیکنان دیگر ارتباط بگیر و بخشی از جامعه سرور باش.</p></article>
+    <article class="feature-card"><span class="feature-icon">✧</span><h3>پشتیبانی</h3><p>در صورت داشتن سؤال یا مشکل، درخواست پشتیبانی ثبت کن.</p></article>
+  </div>
+</section>
+
+<section class="section split-section" id="account">
+  <div><span class="eyebrow">PLAYER AREA</span><h2>ورود به دنیای آر‌سنال</h2><p class="muted">این بخش در حال حاضر نمایشی است. برای حساب کاربری واقعی باید سامانه ورود و پایگاه داده متصل شود.</p></div>
+  <div class="account-card">
+    <div class="tabs"><button class="tab active" data-tab="login">ورود</button><button class="tab" data-tab="register">ثبت‌نام</button></div>
+    <form id="loginForm" class="account-form"><label>نام کاربری<input required placeholder="نام کاربری خود را وارد کن"></label><label>رمز عبور<input required type="password" placeholder="رمز عبور"></label><button class="btn primary full" type="submit">ورود نمایشی</button></form>
+    <form id="registerForm" class="account-form hidden"><label>نام کاربری<input required placeholder="یک نام کاربری انتخاب کن"></label><label>ایمیل<input required type="email" placeholder="example@email.com"></label><label>رمز عبور<input required type="password" minlength="6" placeholder="حداقل ۶ کاراکتر"></label><button class="btn primary full" type="submit">ثبت‌نام نمایشی</button></form>
+    <p class="form-hint" id="accountMessage">برای آزمایش ظاهر فرم می‌توانی اطلاعات دلخواه وارد کنی؛ این فرم حساب واقعی ایجاد نمی‌کند.</p>
+  </div>
+</section>
+
+<section class="section" id="shop">
+  <div class="section-head"><div><span class="eyebrow">ARSENAL STORE</span><h2>فروشگاه سرور</h2></div><p>محصولات و امکانات ویژه در این بخش معرفی می‌شوند.</p></div>
+  <div class="shop-grid">
+    <article class="shop-card"><div class="shop-art gold-art">VIP</div><h3>عضویت VIP</h3><p>امکانات ویژه برای بازیکنان</p><div class="shop-bottom"><b>قیمت: به‌زودی</b><button onclick="showToast('فروشگاه هنوز به سیستم پرداخت متصل نشده است.')">جزئیات</button></div></article>
+    <article class="shop-card"><div class="shop-art red-art">+</div><h3>بسته ویژه</h3><p>بسته‌های قابل تهیه در سرور</p><div class="shop-bottom"><b>قیمت: به‌زودی</b><button onclick="showToast('فروشگاه هنوز به سیستم پرداخت متصل نشده است.')">جزئیات</button></div></article>
+    <article class="shop-card"><div class="shop-art dark-art">★</div><h3>آیتم اختصاصی</h3><p>آیتم‌های ویژه و مناسبتی</p><div class="shop-bottom"><b>قیمت: به‌زودی</b><button onclick="showToast('فروشگاه هنوز به سیستم پرداخت متصل نشده است.')">جزئیات</button></div></article>
+  </div>
+</section>
+
+<section class="section" id="ranking">
+  <div class="section-head"><div><span class="eyebrow">TOP PLAYERS</span><h2>برترین بازیکنان</h2></div><p>جدول رتبه‌بندی پس از اتصال به دیتابیس نمایش داده می‌شود.</p></div>
+  <div class="empty-state"><span>♛</span><h3>رتبه‌بندی به‌زودی فعال می‌شود</h3><p>اطلاعات بازیکنان هنوز به سایت متصل نشده است.</p></div>
+</section>
+
+<section class="section news-rules">
+  <div id="news"><span class="eyebrow">LATEST NEWS</span><h2>آخرین اخبار</h2><article class="news-card"><small>اخبار سرور</small><h3>به‌زودی منتظر خبرهای جدید باشید</h3><p>اطلاعیه‌ها، رویدادها و تغییرات مهم سرور در این قسمت قرار می‌گیرند.</p></article></div>
+  <div id="rules"><span class="eyebrow">COMMUNITY RULES</span><h2>قوانین جامعه</h2><div class="rules-card"><p><b>۰۱</b> به بازیکنان و اعضای تیم مدیریت احترام بگذار.</p><p><b>۰۲</b> از ایجاد مزاحمت و برهم زدن تجربه دیگران خودداری کن.</p><p><b>۰۳</b> قوانین کامل سرور پیش از شروع فعالیت منتشر می‌شود.</p></div></div>
+</section>
+
+<section class="section support-section" id="support">
+  <div><span class="eyebrow">WE ARE HERE TO HELP</span><h2>به کمک نیاز داری؟</h2><p class="muted">پیام خودت را ثبت کن. این نسخه فقط فرم نمایشی دارد و درخواست‌ها برای مدیر ارسال نمی‌شوند.</p></div>
+  <form class="support-form" id="supportForm"><label>موضوع درخواست<input required placeholder="موضوع پیام"></label><label>توضیحات<textarea required rows="4" placeholder="مشکل یا سؤال خودت را بنویس..."></textarea></label><button class="btn primary full" type="submit">ثبت درخواست نمایشی</button></form>
+</section>
+</main>
+
+<footer class="footer"><div class="brand"><span class="brand-mark">A</span><span><b>ARSENAL <i>SAMP</i></b><small>ROLEPLAY COMMUNITY</small></span></div><p>© تمامی حقوق برای جامعه ARSENAL SAMP محفوظ است.</p><a href="#home">بازگشت به بالا ↑</a></footer>
+<div class="toast" id="toast"></div>
+<script>
+const menuToggle=document.getElementById('menuToggle');
+const mainNav=document.getElementById('mainNav');
+menuToggle.addEventListener('click',()=>mainNav.classList.toggle('open'));
+mainNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mainNav.classList.remove('open')));
+function showToast(message){const toast=document.getElementById('toast');toast.textContent=message;toast.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>toast.classList.remove('show'),2800)}
+function copyServer(){showToast('آدرس سرور هنوز تنظیم نشده است.')}
+document.querySelectorAll('.tab').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(tab=>tab.classList.remove('active'));
+ button.classList.add('active');
+ document.getElementById('loginForm').classList.toggle('hidden',button.dataset.tab!=='login');
+ document.getElementById('registerForm').classList.toggle('hidden',button.dataset.tab!=='register');
+}));
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('accountMessage').textContent='این ورود فقط نمایشی است؛ برای ورود واقعی باید بک‌اند اضافه شود.';showToast('فرم ورود آزمایشی ثبت شد.')});
+document.getElementById('registerForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('accountMessage').textContent='این ثبت‌نام فقط نمایشی است و حساب واقعی ساخته نشد.';showToast('فرم ثبت‌نام آزمایشی ثبت شد.')});
+document.getElementById('supportForm').addEventListener('submit',e=>{e.preventDefault();e.target.reset();showToast('فرم آزمایشی ثبت شد؛ هنوز به مدیر ارسال نمی‌شود.')});
+</script>
+</body>
+</html>
